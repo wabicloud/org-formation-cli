@@ -9,6 +9,7 @@
   ],
   "scripts": {
     "build": "npx ttsc",
+    "prepare": "npm run build",
     "prepublishOnly": "npm run build",
     "lint": "npx eslint './src/**/*.ts'",
     "lint:fix": "npx eslint --fix './src/**/*.ts'",
